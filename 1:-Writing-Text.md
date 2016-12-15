@@ -1,1 +1,1 @@
-# Methods for writing text.
+Methods for writing text.
