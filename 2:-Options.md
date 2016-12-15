@@ -34,4 +34,12 @@ How much to blur the shadow.
 
 # StrokeOptions
 ##### style
-Stroke style to use
+Stroke style to use.
+
+##### width
+Width of the stroke.
+
+##### join
+The way the lines are joined.
+
+For more information about the canvas-related properties, see [this](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D).
