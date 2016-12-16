@@ -76,7 +76,7 @@ Returns this CanvasWriter.
 Calls writeWordWrapped() multiple times.  
 Returns this CanvasWriter.
 
-##### write()
+##### write(lines, maxWidth, writeOptions, strokeOptions)
 `lines` Multiple lines to write, either in an array or separated with newlines.  
 `maxWidth`  Maximum width of the line.  
 `writeOptions` Options for drawing.  
