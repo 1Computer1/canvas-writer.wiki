@@ -8,6 +8,9 @@ Offset for y-coord.
 ##### spacing
 Spacing between lines.
 
+##### breakSpacing
+Spacing for when there are more than one newline in a row.
+
 ##### maxLines
 Maximum amount of lines.
 
@@ -19,6 +22,12 @@ Fill style to use.
 
 ##### align
 Alignment of the text.
+
+##### rotate
+Rotation, in degrees.
+
+##### opacity
+Opacity of the text.
 
 ##### shadowColor
 Color of the shadow.
