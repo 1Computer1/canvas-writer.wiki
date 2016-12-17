@@ -1,5 +1,9 @@
 # Changelog
 
+### 2.0.1
+* Fixed rotation and options not being reset.
+* Fixed maxLines.
+
 ### 2.0.0
 * Multiple new lines now work.
 * breakSpacing option.
